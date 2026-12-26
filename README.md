@@ -1,4 +1,4 @@
-# Athenous for ChatGPT Ads
+# ChatGPT Ads Optimizer - Athenous
 
 Ads in ChatGPT: account review, context hints and ad cards. Paste your exports and get a short answer first, then the evidence behind it. No account is needed.
 
